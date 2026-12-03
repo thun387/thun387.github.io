@@ -1,0 +1,37 @@
+# Skill, audit & archive artifacts
+/.impeccable/
+/.taste-skill/
+/.unslop-anything/
+/.archive/
+
+# Build, verification & documentation files (not needed for client preview)
+/*.py
+/*.cjs
+/*.json
+/DESIGN.md
+/PRODUCT.md
+
+# Unused template kit files inside assets/
+/assets/backgrounds/
+/assets/components/
+/assets/diagrams/
+/assets/effects/
+/assets/icons/
+/assets/layout/
+/assets/moments/
+/assets/motion/
+/assets/objects/
+/assets/photos/
+/assets/scenes/
+/assets/ui/
+/assets/starter.html
+/assets/brand.css
+/assets/corporate.css
+/assets/itecom-site.css
+/assets/refinement.css
+/assets/system.css
+/assets/system.js
+
+# OS metadata
+Thumbs.db
+.DS_Store

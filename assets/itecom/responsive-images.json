@@ -1,0 +1,349 @@
+{
+  "hero-plant.jpg": {
+    "width": 1600,
+    "height": 1067,
+    "variants": [
+      {
+        "file": "thumb-hero-plant-480.webp",
+        "width": 480
+      },
+      {
+        "file": "thumb-hero-plant-960.webp",
+        "width": 960
+      }
+    ],
+    "source": "hero-plant.jpg",
+    "retouched": false
+  },
+  "hero-enhanced.webp": {
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      {
+        "file": "thumb-hero-enhanced-480.webp",
+        "width": 480
+      },
+      {
+        "file": "thumb-hero-enhanced-960.webp",
+        "width": 960
+      },
+      {
+        "file": "hero-enhanced.webp",
+        "width": 1536
+      }
+    ],
+    "source": "hero-plant.jpg",
+    "retouched": true,
+    "preview": "preview-hero-enhanced.webp"
+  },
+  "thanh-hoa-plant.jpg": {
+    "width": 1440,
+    "height": 1080,
+    "variants": [
+      {
+        "file": "thumb-thanh-hoa-plant-480.webp",
+        "width": 480
+      },
+      {
+        "file": "thumb-thanh-hoa-plant-960.webp",
+        "width": 960
+      }
+    ],
+    "source": "thanh-hoa-plant.jpg",
+    "retouched": false,
+    "preview": "preview-thanh-hoa-plant.webp"
+  },
+  "filter-twilight.jpg": {
+    "width": 960,
+    "height": 639,
+    "variants": [
+      {
+        "file": "thumb-filter-twilight-480.webp",
+        "width": 480
+      },
+      {
+        "file": "thumb-filter-twilight-960.webp",
+        "width": 960
+      }
+    ],
+    "source": "filter-twilight.jpg",
+    "retouched": false
+  },
+  "tank-erect.jpg": {
+    "width": 1440,
+    "height": 809,
+    "variants": [
+      {
+        "file": "thumb-tank-erect-480.webp",
+        "width": 480
+      },
+      {
+        "file": "thumb-tank-erect-960.webp",
+        "width": 959
+      }
+    ],
+    "source": "tank-erect.jpg",
+    "retouched": false
+  },
+  "scada-hmi.jpg": {
+    "width": 1440,
+    "height": 904,
+    "variants": [
+      {
+        "file": "thumb-scada-hmi-480.webp",
+        "width": 479
+      },
+      {
+        "file": "thumb-scada-hmi-960.webp",
+        "width": 960
+      }
+    ],
+    "source": "scada-hmi.jpg",
+    "retouched": false
+  },
+  "scrubber-tower.jpg": {
+    "width": 960,
+    "height": 1709,
+    "variants": [
+      {
+        "file": "thumb-scrubber-tower-480.webp",
+        "width": 480
+      },
+      {
+        "file": "thumb-scrubber-tower-960.webp",
+        "width": 960
+      }
+    ],
+    "source": "scrubber-tower.jpg",
+    "retouched": false
+  },
+  "lamella-media.jpg": {
+    "width": 1280,
+    "height": 960,
+    "variants": [
+      {
+        "file": "thumb-lamella-media-480.webp",
+        "width": 480
+      },
+      {
+        "file": "thumb-lamella-media-960.webp",
+        "width": 960
+      }
+    ],
+    "source": "lamella-media.jpg",
+    "retouched": false
+  },
+  "quartz-sand.jpg": {
+    "width": 800,
+    "height": 685,
+    "variants": [
+      {
+        "file": "thumb-quartz-sand-480.webp",
+        "width": 480
+      },
+      {
+        "file": "thumb-quartz-sand-960.webp",
+        "width": 800
+      }
+    ],
+    "source": "quartz-sand.jpg",
+    "retouched": false
+  },
+  "pipe-fittings.jpg": {
+    "width": 500,
+    "height": 375,
+    "variants": [
+      {
+        "file": "thumb-pipe-fittings-480.webp",
+        "width": 480
+      },
+      {
+        "file": "thumb-pipe-fittings-960.webp",
+        "width": 500
+      }
+    ],
+    "source": "pipe-fittings.jpg",
+    "retouched": false
+  },
+  "service-water.jpg": {
+    "width": 400,
+    "height": 300,
+    "variants": [
+      {
+        "file": "thumb-service-water-480.webp",
+        "width": 400
+      }
+    ],
+    "source": "service-water.jpg",
+    "retouched": false
+  },
+  "wastewater-basin.jpg": {
+    "width": 1440,
+    "height": 788,
+    "variants": [
+      {
+        "file": "thumb-wastewater-basin-480.webp",
+        "width": 480
+      },
+      {
+        "file": "thumb-wastewater-basin-960.webp",
+        "width": 959
+      }
+    ],
+    "source": "wastewater-basin.jpg",
+    "retouched": false
+  },
+  "service-upgrade.jpg": {
+    "width": 400,
+    "height": 300,
+    "variants": [
+      {
+        "file": "thumb-service-upgrade-480.webp",
+        "width": 400
+      }
+    ],
+    "source": "service-upgrade.jpg",
+    "retouched": false
+  },
+  "ngoc-tuan-plant.jpg": {
+    "width": 742,
+    "height": 448,
+    "variants": [
+      {
+        "file": "thumb-ngoc-tuan-plant-480.webp",
+        "width": 480
+      },
+      {
+        "file": "thumb-ngoc-tuan-plant-960.webp",
+        "width": 742
+      }
+    ],
+    "source": "ngoc-tuan-plant.jpg",
+    "retouched": false
+  },
+  "pump-install.jpg": {
+    "width": 1440,
+    "height": 1080,
+    "variants": [
+      {
+        "file": "thumb-pump-install-480.webp",
+        "width": 480
+      },
+      {
+        "file": "thumb-pump-install-960.webp",
+        "width": 960
+      }
+    ],
+    "source": "pump-install.jpg",
+    "retouched": false
+  },
+  "mcc-cabinets.jpg": {
+    "width": 960,
+    "height": 583,
+    "variants": [
+      {
+        "file": "thumb-mcc-cabinets-480.webp",
+        "width": 480
+      },
+      {
+        "file": "thumb-mcc-cabinets-960.webp",
+        "width": 960
+      }
+    ],
+    "source": "mcc-cabinets.jpg",
+    "retouched": false
+  },
+  "panel-commission.jpg": {
+    "width": 1080,
+    "height": 1440,
+    "variants": [
+      {
+        "file": "thumb-panel-commission-480.webp",
+        "width": 480
+      },
+      {
+        "file": "thumb-panel-commission-960.webp",
+        "width": 960
+      }
+    ],
+    "source": "panel-commission.jpg",
+    "retouched": false
+  },
+  "filter-array.jpg": {
+    "width": 1280,
+    "height": 960,
+    "variants": [
+      {
+        "file": "thumb-filter-array-480.webp",
+        "width": 480
+      },
+      {
+        "file": "thumb-filter-array-960.webp",
+        "width": 960
+      }
+    ],
+    "source": "filter-array.jpg",
+    "retouched": false
+  },
+  "filter-evening.webp": {
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      {
+        "file": "thumb-filter-evening-480.webp",
+        "width": 480
+      },
+      {
+        "file": "thumb-filter-evening-960.webp",
+        "width": 960
+      },
+      {
+        "file": "filter-evening.webp",
+        "width": 1536
+      }
+    ],
+    "source": "filter-twilight.jpg",
+    "retouched": true,
+    "preview": "preview-filter-evening.webp"
+  },
+  "pump-team.webp": {
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      {
+        "file": "thumb-pump-team-480.webp",
+        "width": 480
+      },
+      {
+        "file": "thumb-pump-team-960.webp",
+        "width": 960
+      },
+      {
+        "file": "pump-team.webp",
+        "width": 1448
+      }
+    ],
+    "source": "pump-install.jpg",
+    "retouched": true
+  },
+  "ngoc-tuan-cover.webp": {
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      {
+        "file": "thumb-ngoc-tuan-cover-480.webp",
+        "width": 480
+      },
+      {
+        "file": "thumb-ngoc-tuan-cover-960.webp",
+        "width": 960
+      },
+      {
+        "file": "ngoc-tuan-cover.webp",
+        "width": 1536
+      }
+    ],
+    "source": "ngoc-tuan-plant.jpg",
+    "retouched": true
+  }
+}
