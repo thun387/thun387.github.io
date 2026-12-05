@@ -345,5 +345,25 @@
     ],
     "source": "ngoc-tuan-plant.jpg",
     "retouched": true
+  },
+  "biofilter-plant.webp": {
+    "width": 1586,
+    "height": 992,
+    "variants": [
+      {
+        "file": "thumb-biofilter-plant-480.webp",
+        "width": 480
+      },
+      {
+        "file": "thumb-biofilter-plant-960.webp",
+        "width": 959
+      },
+      {
+        "file": "biofilter-plant.webp",
+        "width": 1586
+      }
+    ],
+    "source": "../../../assets/images/media/1036_loc_sinh_hoc.jpg",
+    "retouched": true
   }
 }
