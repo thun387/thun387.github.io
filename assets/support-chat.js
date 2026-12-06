@@ -108,7 +108,7 @@
     if (has('cong trinh', 'du an', 'kinh nghiem'))
       return { content: 'Một số công trình tiêu biểu: hệ thống xử lý nước cho Công ty TNHH Nước sạch Ngọc Tuấn - Nagaoka và dịch vụ bảo dưỡng thiết bị tại các khu công nghiệp Bắc Ninh.', links: [LINKS.projects] };
     if (has('lien he', 'dia chi', 'so dien thoai', 'hotline', 'ky su', 'email', 'goi'))
-      return { content: 'Hotline: 0877 232 989 / 0896 112 234 · Email: Sales@itecomcorp.vn · Địa chỉ: 02D/107 Hữu Hưng, Tây Mỗ, Nam Từ Liêm, Hà Nội.', links: [LINKS.contact] };
+      return { content: 'Hotline: 0877 232 989 / 0896 112 234 · Email: Sales@itecomcorp.vn · Địa chỉ: NV5.28, KĐT chức năng Tây Mỗ, 272 Hữu Hưng, phường Tây Mỗ, Hà Nội.', links: [LINKS.contact] };
     if (has('xin chao', 'chao', 'hello', 'hi'))
       return { content: 'Chào bạn. Bạn cứ hỏi về thiết bị, dịch vụ hoặc công trình của ITECOM.' };
     return { content: 'Câu này cần được tư vấn trực tiếp. Bạn gọi 0877 232 989 hoặc gửi yêu cầu, chúng tôi sẽ liên hệ lại.', links: [LINKS.contact] };
